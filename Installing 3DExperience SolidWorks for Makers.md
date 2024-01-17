@@ -117,7 +117,7 @@ Assuming your Roles appear as shown and described above, you are ready to contin
 
 ## 6. Download & Install the Launcher application
 
-#### ***NOTE: before continuing with this and subsequent sections, again make sure you have sufficient space available on the disk on which you intend to install SolidWorks for Makers. It is recommended to use the default installation directories, which will be on your C: drive. SolidWorks for Makers alone will take approx. 16.5GB of space.***
+***NOTE: before continuing with this and subsequent sections, again make sure you have sufficient space available on the disk on which you intend to install SolidWorks for Makers. It is recommended to use the default installation directories, which will be on your C: drive. SolidWorks for Makers alone will take approx. 16.5GB of space.***
 
 Now, click on the **3DEXPERIENCE SOLIDWORKS Professional** role. The left column will now switch to show the applications available to the Role, including SolidWorks, as shown below:
 
