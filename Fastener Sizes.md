@@ -1,4 +1,4 @@
-# SolidWorks Tip 1: Fastener Sizes
+# Fastener Sizes
 
 As you build your robot, you will be drilling and tapping hundreds of holes. A reference that you will always want to have handy is a Tap and Clearance Drill Chart. This document will point you toward a typical chart, as well as explain how SolidWorks standard fasteners are dimensioned.
 
