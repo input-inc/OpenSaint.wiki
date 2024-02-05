@@ -1,7 +1,3 @@
-
-![Input-Inc logo](https://www.input-inc.com/_include/img/slider-images/image01.jpg "Header")
-
-
 # Installing 3DExperience / SolidWorks for Makers
 
 This document will step you through installing 3DExperience / SolidWorks for Makers. It can be a daunting process to get to the point where you can launch SolidWorks for Makers, after subscribing, as SolidWorks for Makers feels as if it's "hidden" within the 3DExperience community environment. This Procedure aims to simplify that initial setup process.
