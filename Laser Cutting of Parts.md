@@ -1,6 +1,4 @@
 
-# laser cutting of parts
-
 This document will describe the workflow necessary to go from a part design in SolidWorks to a cut piece of physical material, using an online vendor. Two different options / workflows will be presented, both of which require a 2D file.
 
 Think of a 2D file as capturing a specific view or face of a 3D part.
