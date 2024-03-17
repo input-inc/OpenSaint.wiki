@@ -18,7 +18,7 @@ Both workflow options will be described independently in sections below.
 
 **Prerequisites required:**
 - SolidWorks for Makers 2024
-- Access to the Input-Inc. CAD repository *(The February 2024 CAD Release will be referenced in the include examples)*
+- Access to the Input-Inc. CAD repository *(The February 2024 CAD Release will be referenced in the included examples)*
 
 
 ***Note:*** *A first obvious contrast between the options / workflows presented below will be in the different file formats used for each: DWG (.dwg) files vs. DXF (.dxf) files. For the purposes of this document, and for the workflows described, these two file formats can be considered to be interchangeable. Both are indeed 2D CAD files. DWG files are in a binary format (and therefore smaller in file size) whereas DXF files are text-based (ASCII) files.  Most online laser cutting vendors accept both file types.*
