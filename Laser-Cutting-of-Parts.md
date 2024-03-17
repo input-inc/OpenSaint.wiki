@@ -197,7 +197,8 @@ In this example, we will use the pre-exported 2D file to make the Side Plates fo
 ![](./img/sw_screenshots/laser_cutting_of_parts/example2_img1_assy.jpg)
 
 
-The difference illustrated in this example, compared to Example 1, is that this part has countersinks. For example, this is a view of the Left part with the countersinks highlighted:
+The difference illustrated in this example, compared to Example 1, is that this part has countersinks. For example, this is a view of the Left part with the countersinks highlighted:  
+
 ![](./img/sw_screenshots/laser_cutting_of_parts/example2_img2_countersinks.jpg)
 
 What does that mean to us, in regard to ordering parts from SendCutSend? Investigating the part geometry, we can see that the Left and Right Side Plates are identical, except for the countersinks.
