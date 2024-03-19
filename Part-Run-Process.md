@@ -1,5 +1,3 @@
-# Part Run Process
-
 ## Step 1. - Indicate your interest.
 
 When a part run is posted, the part information, material, quantity and price will be indicated on the post. Sometimes the minimum quantity for the run will also be listed to reach that price. If you want in on the run, make a comment indicating how many of that run you want. At this moment nothing is binding.
