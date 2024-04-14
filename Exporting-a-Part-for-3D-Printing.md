@@ -1,6 +1,3 @@
-
-# Exporting a Part for 3D Printing
-
 This document will describe the workflow necessary to export a 3D part in SolidWorks to a file that can then be imported to your 3D printing slicer program.
 
 Two different options / workflows will be presented by examples, and the pros and cons of each will be discussed.
