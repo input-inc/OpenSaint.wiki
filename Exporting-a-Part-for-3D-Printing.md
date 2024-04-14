@@ -98,7 +98,7 @@ You will then be presented with the tessellated STL preview as shown below:
 
 ![](./img/sw_screenshots/exporting_for_3d_printing/example2_step2_img3_stl_preview.jpg)
 
-Click the **Yes** button to save the part.
+Click the **Yes** button to save the part. You can now import the .STL file into your Slicer software and start printing.
 
    ___  
 
