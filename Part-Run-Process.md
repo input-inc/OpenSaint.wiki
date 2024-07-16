@@ -1,6 +1,6 @@
 ## Step 1. - Indicate your interest.
 
-When a part run is posted, the part information, material, quantity and price will be indicated on the post. Sometimes the minimum quantity for the run will also be listed to reach that price. If you want in on the run, make a comment indicating how many of that run you want. At this moment nothing is binding.
+When a part run is posted, the part information, material, quantity and price will be indicated on a post in the [Input-Inc. Builder Community Facebook Group](https://www.facebook.com/groups/inputinc). Sometimes the minimum quantity for the run will also be listed to reach that price. If you want in on the run, make a comment indicating how many of that run you want. At this moment nothing is binding.
 
 ## Step 2. - The Run Closes
 
@@ -23,3 +23,20 @@ When parts arrive they will go through a short quality assurance phase where the
 ## Step 6. - Shipping
 
 Your individual shipping cost will be calculated and **you will be messaged again via Facebook Messenger to arrange payment for shipping.** Again use the same PayPal address and method as before. If you live in a country besides the USA you will be allowed to “bank” parts to save on shipping. This means parts can be held until they reach a threshold by which you want to ship them. *NOTE: Patreon member discounts are not applied to shipping.* Once parts are shipped you will receive a tracking number. **Once parts leave our hands we take no responsibility for their arrival. If parts never arrive we cannot reimburse you.** If parts are returned we’ll be happy to re-arrange shipping but at your cost. Please be aware of all shipping requirements and customs clearance for your country.
+
+## What if I missed a run?
+
+Good news! If you missed out on a part run, any extra part inventory may be purchased from the OpenSaint Part Inventory Store. 
+
+**NOTE: Parts in inventory are available for purchase by Patreon members only.** Consider signing up at the [Input Inc Patreon](https://www.patreon.com/inputinc).
+
+Check out the available parts availability by looking at Ramon's tab of the [inventory spreadsheet](https://docs.google.com/spreadsheets/d/1wjoVz0FKgDMVw29Vhd8r6FyhR2xi7lMMy8atvSe49dA/edit?fbclid=IwZXh0bgNhZW0CMTEAAR1zSM2Wt1YiyAb_yK4YYuXcwWb2YNj8EwSl0x3jVqMiVqD0Vlh3Nn7CZj0_aem_o-ZZK54tiqHCd6hbXyZOBg&gid=1866410823#gid=1866410823).
+
+If you find a part listed that you'd like to purchase, please make a post to the [Input-Inc. Builder Community Facebook Group](https://www.facebook.com/groups/inputinc).
+
+
+
+
+
+
+

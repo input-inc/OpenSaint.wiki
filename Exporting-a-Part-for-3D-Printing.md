@@ -1,14 +1,14 @@
 This document will describe the workflow necessary to export a 3D part in SolidWorks to a file that can then be imported to your 3D printing slicer program.
 
-Two different options / workflows will be presented by examples, and the pros and cons of each will be discussed.
-
-In addition, tips for dealing with a Part that contains multiple Bodies will be discussed.
-
-In general, there are two approaches you can take:
+Two different options / workflows will be presented by examples, and the pros and cons of each will be discussed:
 1. ***(Preferred)*** *Export to a STEP file* or  
 2. *Export to an STL file*
 
 Both workflow options will be described independently in sections below.
+
+In addition, tips for dealing with a Part that contains multiple Bodies will be discussed.
+
+Finally, an example will be provided to demonstrate how to re-orient a part prior to export. This can be beneficial if having parts printed by a 3rd party vendor that assumes that the part to be printed will open in the proper / desired print orientation.
 
 **Prerequisites required:**
 - SolidWorks for Makers 2024
@@ -136,8 +136,10 @@ Now, go to the **File** menu and select **Export As...** as shown in the image b
 ![](./img/sw_screenshots/exporting_for_3d_printing/multiple_bodies_img5_body1_export.jpg)
 
 Follow whichever workflow you prefer (STEP or STL, referencing the examples above as necessary). Two additional steps are required, however:
-- Append the file name to be something unique (such as adding **"left"** or **"right"** to the file name), as SolidWorks defaults to the name of the Part, not a unique name of the Body, and
-- once you then click the **Export** button, you will be presented with an additional dialog window. Make sure to pick **Selected bodies** as shown below.
+
+1. Append the file name to be something unique (such as adding **"left"** or **"right"** to the file name), as SolidWorks defaults to the name of the Part, not a unique name of the Body.
+
+3. once you then click the **Export** button, you will be presented with an additional dialog window. Make sure to pick **Selected bodies** as shown below.
 
 ![](./img/sw_screenshots/exporting_for_3d_printing/multiple_bodies_img6_body1_selected_bodies_choice.jpg)
 
@@ -145,3 +147,95 @@ Once that Body is saved, select the other **Split1\[2]** body in the FeatureMana
 
    ___  
 
+## Re-orienting a Part Prior to Exporting
+If performing slicing yourself, it is always possible to re-orient the exported part in your slicing program. However, if you are using a 3rd party vendor to print parts for you, it is always suggested to make sure that the part will be imported by them already in your preferred orientation. This can help avoid confusion, and can be very important in the case of standard FDM printing, where:
+- given that the strength of an FDM printed part is anisotropic, and as such it is required that the stronger features (perimeters / wall loops) provide strength in the required directions. In other words, you may need to avoid part separation along the weaker Z-axis / layer direction.
+- a part face that is cosmetically important may want to be face-down on the print bed.
+- costs can be minimized through proper orientation, minimizing support material and/or the need for post-processing.
+
+**NOTE: This procedure ONLY works if exporting to STL!** Use only if necessary for a 3rd party vendor.
+
+Let's use **\[TDRV-COVR-01-L] Shield Covering (Left).SLDPRT** as our example. When opened it looks like this:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img1_opened_part.jpg)
+
+As an example, we will export the Body named **Chamfer3**. Go ahead and hide the other 2 Bodies in this Part file to keeps things easy to see:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img2_only_one_body.jpg)
+
+Now, let's assume we want the outer face (highlighted in the screenshot below) to be down on the bed when printed, to get the best cosmetic surface on that viewable face... and to eliminate the need for support material.
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img3_outer_face.jpg)
+
+The simplest approach to re-orienting the part prior to exporting is to:
+	1. create a new Coordinate System that is oriented properly and tied directly to the Body to be exported, then
+	2. select that new Coordinate System when exporting, to tell SolidWorks to use that orientation.
+
+First, we need to create the new Coordinate System that is oriented properly to the part. To do this, select the ***Features*** tab, then ***Reference Geometry***, then ***Coordinate System*** as shown below.  
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img4_coord_system.jpg)
+
+The new Coordinate System we will define needs to be pinned to the face we want to be facing up (NOT the face on the print bed!).
+
+The tool presents you with several selections to be made, as shown below:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img5_coord_options.jpg)
+
+The ***Position*** entry is selected by default, so click a point on the upwards face of the Body. Ideally, we would pick the exact center of the part but it is not critical. Try to select a point that is near the center of the Body as much as possible, as shown below:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img6_origin.jpg)
+
+A tricolor coordinate system will be drawn at that location:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img7_origin2.jpg)
+
+Then, in the ***Orientation*** section of the Coordinate System options, click in the white box beneath ***Z axis:***. It will turn blue once selected.
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img8_z_axis_box.jpg)
+
+Now, click on a desired **upward face** of the Body as shown below:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img9_upwards_face.jpg)
+
+Finally, we need to make sure that the Z-axis (blue) pointer is pointing in the right direction. **It must be pointing *directly away* from the selected face of the Body, not *through* the Body.** This is the **correct** direction the Z-axis (blue) pointer must be facing:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img10_z_direction.jpg)
+
+***IMPORTANT:** If the orientation of the blue Z-axis pointer is not correct, click the **Reverse Z Axis Direction** button to the left of the **Z-AXIS** selection as shown below to flip it:*
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img11_reverse_z.jpg)
+
+Click the **OK** (green checkmark)  to confirm your selections, and the new coordinate system will be created in the FeatureManager tree:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img12_coord_system_created.jpg)
+
+*Note: it is assumed here that defining the face to be up when printed is sufficient, such that it is not important to define the other directions. I.e., it is not important that the Front be the front (instead of the Rear or Left) when printed, etc.*
+
+
+With the new Coordinate System defined, we are ready to export our part.
+
+Go to the **File** menu and select **Export As...** as shown in the image below:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img13_export_as.jpg)
+
+Select STL as the file type, and enter a unique file name to save as.
+
+Then, click the **Options...** button:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img14_export_options.jpg)
+
+In the System Options dialog that appears, click **Export** in the left column, then under **File Format** select your intended file format, and then finally select the **Output coordinate system** as shown below:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img15_export_selections.jpg)
+
+Click **OK** to close the System Options dialog, and then click the **Export** button to export the STL file.
+
+*Note: when you click the **Export** button, you may be presented with an additional dialog window. If so, make sure to pick **Selected bodies** as shown below.*
+
+![](./img/sw_screenshots/exporting_for_3d_printing/multiple_bodies_img6_body1_selected_bodies_choice.jpg)
+
+If the exported STL is now opened in a slicer program, we can see our specified orientation is correct, with the intended outside cosmetic face down on the print bed:
+
+![](./img/sw_screenshots/exporting_for_3d_printing/reorienting_img16_slicer_orientation.jpg)
+
+   ___  
