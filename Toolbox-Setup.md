@@ -1,4 +1,3 @@
-# Toolbox Setup
 
 This document will show you how to configure 3DExperience / SolidWorks for Makers to use the Input-Inc. team's Toolbox.
 
