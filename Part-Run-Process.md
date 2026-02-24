@@ -1,6 +1,6 @@
 ## Step 1. - Indicate your interest.
 
-When a part run is posted, the part information, material, quantity and price will be indicated on a post in the [Input-Inc. Builder Community Facebook Group](https://www.facebook.com/groups/inputinc). Sometimes the minimum quantity for the run will also be listed to reach that price. If you want in on the run, make a comment indicating how many of that run you want. At this moment nothing is binding.
+When a part run is posted, the part information, material, quantity and price will be indicated on a post in the [Input-Inc. Builder Community Facebook Group](https://www.facebook.com/groups/inputinc). Sometimes the minimum quantity for the run will also be listed to reach that price. If you want in on the run, go to the OpenSAINT store link for that run and go through the purchase process. Include your shipping destination address when ordering. DO NOT SEND PAYMENT YET. Just checkout through the store. This will hold your place in the run when it closes. If you are a Patreon member you may add other products to include when the run closes. Please be aware it might be months before the run closes based on demand. If you do not wish to bundle the parts for delivery then submit separate orders.
 
 ## Step 2. - The Run Closes
 
@@ -10,7 +10,7 @@ When a minimum has been reached, the run will close and fund collection will beg
 
 ## Step 3. - Initial Payment
 
-Payments are made in 2 steps. The first is to secure the funds to submit the run. **Payments should be made via PayPal (address given in the chat) using the “Friends and Family” method.** If you use the “Goods and Services” method you must increase the price by the amount PayPal adds as a fee. Please include your shipping address either in the payment notes or via chat. If you need some other payment method you can communicate that in the chat. Once payment has been received you are locked in to receive those parts. If you want to secure alternate shipping means please indicate it here. Otherwise we will use Pirate Ship to calculate the cheapest price to reach you.
+Payments are made in 2 steps. The first is to secure the funds to submit the run. **Payments should be made via PayPal (address given in the chat) using the “Friends and Family” method.** If you use the “Goods and Services” method you must increase the price by the amount PayPal adds as a fee. If you need some other payment method you can communicate that in the chat. Once payment has been received you are locked in to receive those parts. If you want specific shipping means please indicate it during the chat. Local pickup is also available if you're in the San Francisco bay area.
 
 ## Step 4. - The Waiting
 
@@ -30,13 +30,4 @@ Good news! If you missed out on a part run, any extra part inventory may be purc
 
 **NOTE: Parts in inventory are available for purchase by Patreon members only.** Consider signing up at the [Input Inc Patreon](https://www.patreon.com/inputinc).
 
-Check out the available parts availability by looking at Ramon's tab of the [inventory spreadsheet](https://docs.google.com/spreadsheets/d/1wjoVz0FKgDMVw29Vhd8r6FyhR2xi7lMMy8atvSe49dA/edit?fbclid=IwZXh0bgNhZW0CMTEAAR1zSM2Wt1YiyAb_yK4YYuXcwWb2YNj8EwSl0x3jVqMiVqD0Vlh3Nn7CZj0_aem_o-ZZK54tiqHCd6hbXyZOBg&gid=1866410823#gid=1866410823).
-
-If you find a part listed that you'd like to purchase, please make a post to the [Input-Inc. Builder Community Facebook Group](https://www.facebook.com/groups/inputinc).
-
-
-
-
-
-
-
+Check out the available parts through the [OpenSAINT store](https://store.opensaint.org)
