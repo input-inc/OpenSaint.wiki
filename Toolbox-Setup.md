@@ -18,7 +18,7 @@ The instructions below were written using SolidWorks for Makers 2026.
 :warning:
 ### `CAUTION!!`
 `Please note the following:`
-  * `Re-download a clean copy of the CAD repository before following the steps below.'
+  * `Re-download a clean copy of the CAD repository before following the steps below.`
   * `Toolbox changes and updates will likely not be retained if you have modified any of the files in your local copy of the CAD repository.`
   *`Failure to heed the above recommendations will likely result in a broken Toolbox / improper functionality.`*
    ___
