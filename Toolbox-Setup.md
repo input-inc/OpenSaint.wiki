@@ -13,6 +13,16 @@ The instructions below were written using SolidWorks for Makers 2026.
 ### `NOTE:`
 `you must be logged in as an Administrator for the setup instructions below to work properly.`
    ___
+
+   ___
+:warning:
+### `CAUTION!!`
+`Please note the following:`
+  * `Re-download a clean copy of the CAD repository before following the steps below.'
+  * `Toolbox changes and updates will likely not be retained if you have modified any of the files in your local copy of the CAD repository.`
+  *`Failure to heed the above recommendations will likely result in a broken Toolbox / improper functionality.`*
+   ___
+   
    
 ## Configuring SolidWorks for a custom Toolbox
 
