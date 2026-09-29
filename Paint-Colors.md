@@ -22,8 +22,11 @@ You may have good luck using the following for Primer and the clear coat:
 - Rust-oleum Automotive Primer (12 oz. aerosol)
 - Rust-oleum Matte Clear Enamel (12 oz. aerosol)
 
+## Orange Neck Cylinder
 
+Since the older style orange anodized neck cylinders are hard to come by, we recommend using the following paint over the newer style cylinders of the same size. Mask off the shaft or disassemble the cylinder, and insert screws into the holes so that the threads don't get painted.
 
+[VHT Engine Metallic - Copper Spray Paint - SP402](https://www.oreillyauto.com/detail/c/engine-metallic/vht-engine-metallic-11-ounce-burnt-copper-spray-paint/vht2/sp402)
 
 
 
